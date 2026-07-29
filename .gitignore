@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Secrets
+*.json
+.secrets/
+
+# SSH keys
+*.pem
+*.key
+
+# Ansible
+*.retry
